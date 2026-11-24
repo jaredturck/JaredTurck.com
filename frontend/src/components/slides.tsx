@@ -94,7 +94,6 @@ export function EkhayaSlide({ active }: SlideProps) {
         </div>
         <div className='mt-4 flex flex-wrap gap-2'>
           <ActionLink href='https://ekhaya.uk/' className='border-ekhaya bg-ekhaya text-surface hover:bg-ekhaya/10'>Visit site</ActionLink>
-          <ActionLink href='https://github.com/jaredturck/Ekhaya'>GitHub</ActionLink>
         </div>
       </section>
     </div>
