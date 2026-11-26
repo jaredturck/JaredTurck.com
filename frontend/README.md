@@ -12,7 +12,7 @@ A single-route React + TypeScript + Tailwind portfolio presented as a full-scree
   - Hero
   - AnyHJS
   - Titus AI
-  - JaredCalc
+  - Anime Diffusion
   - TkDraw
   - Fisher AI
   - Neural Net Linear

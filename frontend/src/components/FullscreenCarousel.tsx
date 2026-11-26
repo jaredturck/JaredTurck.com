@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import type { ComponentType, CSSProperties } from 'react'
+import AnimeDiffusionSlide from './AnimeDiffusionSlide'
 import CarouselHeader from './CarouselHeader'
 import arrow_left from '../images/arrow-left.svg'
 import arrow_right from '../images/arrow-right.svg'
@@ -10,7 +11,6 @@ import {
   GeoidPmSlide,
   AnyHjsSlide,
   TitusAiSlide,
-  JaredCalcSlide,
   TkDrawSlide,
   FisherAiSlide,
   NeuralNetSlide,
@@ -84,7 +84,7 @@ export default function FullscreenCarousel() {
           <CarouselSlide index={2} component={GeoidPmSlide} active_index={active_index} on_select={set_active_index} />
           <CarouselSlide index={3} component={AnyHjsSlide} active_index={active_index} on_select={set_active_index} />
           <CarouselSlide index={4} component={TitusAiSlide} active_index={active_index} on_select={set_active_index} />
-          <CarouselSlide index={5} component={JaredCalcSlide} active_index={active_index} on_select={set_active_index} />
+          <CarouselSlide index={5} component={AnimeDiffusionSlide} active_index={active_index} on_select={set_active_index} />
           <CarouselSlide index={6} component={TkDrawSlide} active_index={active_index} on_select={set_active_index} />
           <CarouselSlide index={7} component={FisherAiSlide} active_index={active_index} on_select={set_active_index} />
           <CarouselSlide index={8} component={NeuralNetSlide} active_index={active_index} on_select={set_active_index} />
