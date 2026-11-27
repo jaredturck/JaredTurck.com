@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { SlideProps } from './slide_helpers'
-import { ActionLink, ExternalArrow, NeuralLayer, ProcessStep, ProjectBadge, ScreenshotButton, Slide, Statistic, TechnologyGroup, WindowBar } from './slide_helpers'
+import { ActionLink, ExternalArrow, NeuralLayer, ProcessStep, ProjectBadge, ScreenshotButton, Slide, TechnologyGroup, WindowBar } from './slide_helpers'
 
 import hero_image from '../images/hero_section.avif'
 
@@ -19,14 +19,7 @@ import anyhjs_img5 from '../images/anyhjs_img5.avif'
 import anyhjs_img6 from '../images/anyhjs_img6.avif'
 import anyhjs_logo from '../images/anyhjs_logo.webp'
 
-import signal_icon from '../images/SignalIcon.svg'
-import wifi_icon from '../images/WifiIcon.svg'
-import battery_icon from '../images/BatteryIcon.svg'
-import camera_dot from '../images/CameraDot.svg'
-import back_icon from '../images/BackIcon.svg'
-import home_icon from '../images/HomeIcon.svg'
-import recent_icon from '../images/RecentIcon.svg'
-import titus_logo from '../images/titus_ai_logo.webp'
+import titus_screenshot from '../images/titus_ai_screenshot.webp'
 
 import tkdraw_image from '../images/tkdraw_image1.webp'
 
@@ -171,78 +164,20 @@ export function AnyHjsSlide({ active }: SlideProps) {
 
 export function TitusAiSlide({ active }: SlideProps) {
   return (
-    <div className='absolute inset-0 overflow-hidden bg-canvas bg-linear-to-br from-surface via-canvas to-cyan/15 text-white transform-3d'>
-      <svg className='pointer-events-none absolute inset-0 size-full fill-none stroke-cyan/5' aria-hidden='true'>
-        <defs>
-          <pattern id='titus-grid' width='48' height='48' patternUnits='userSpaceOnUse'>
-            <path d='M48 0H0V48' />
-          </pattern>
-        </defs>
-        <rect width='100%' height='100%' fill='url(#titus-grid)' />
-      </svg>
-      <div className='absolute -top-48 -right-40 size-136 rounded-full border border-cyan/20' />
-      <div className='absolute -bottom-56 left-88 size-88 rounded-full border border-cyan/20' />
-      <div className='absolute top-1/2 left-12 z-10 max-xl:left-9 w-11/24 max-w-xl -translate-y-9/20 translate-z-12 max-md:inset-x-3.5 max-md:top-auto max-md:bottom-14 max-md:z-20 max-md:max-h-4/9 max-md:w-auto max-md:translate-y-0 max-md:translate-z-24 max-md:overflow-y-auto max-md:rounded-2xl max-md:bg-surface/90 max-md:p-4 max-md:backdrop-blur-lg'>
-        <ProjectBadge mark='~' label='TITUS AI' className='border-cyan/30 bg-surface/55 text-cyan' />
-        <h2 className='mt-4 text-5xl leading-none font-normal tracking-tighter max-md:text-4xl lg:text-6xl xl:text-7xl'>Titus AI</h2>
-        <p className='mt-4 max-w-xl text-sm leading-relaxed text-white/75 lg:text-base'>A GPT-style chatbot project with a clean web UI and a model-first focus on token prediction and inference flow.</p>
-        <div className='mt-5 grid grid-cols-3 gap-3'>
-          <Statistic label='PARAMS' value='159.4M' />
-          <Statistic label='DECODER' value='8 layers' />
-          <Statistic label='VOCAB' value='50,259' />
+    <div className='absolute inset-0 overflow-hidden bg-[#0c1b17] transform-3d'>
+      <img className='absolute inset-0 h-full w-full object-cover object-top' src={titus_screenshot} alt='Titus AI website showing an example conversation' width={1626} height={903} loading='lazy' draggable='false' />
+      <section className={`absolute bottom-18 left-9 z-20 w-11/24 max-w-xl rounded-r-3xl border border-l-4 border-emerald-300/50 bg-black/65 p-6 text-white shadow-2xl shadow-black/40 backdrop-blur-lg transition duration-700 delay-150 motion-reduce:transition-none xl:left-12 xl:p-7 max-md:inset-x-3 max-md:bottom-14 max-md:max-h-2/3 max-md:w-auto max-md:max-w-none max-md:overflow-y-auto max-md:p-5 ${active ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`} inert={!active}>
+        <h2 className='font-serif text-6xl font-medium leading-none tracking-tighter xl:text-8xl max-md:text-5xl'>Titus <span className='text-emerald-200'>AI</span></h2>
+        <p className='mt-4 max-w-lg text-base leading-relaxed text-white/80 max-md:text-sm'>I trained this small language model from scratch for short, everyday conversations.</p>
+        <div className='mt-4 flex flex-wrap gap-2 text-xs text-emerald-100 max-sm:hidden'>
+          <span className='rounded-full border border-emerald-200/25 bg-emerald-100/5 px-2.5 py-1.5'>17M parameters</span>
+          <span className='rounded-full border border-emerald-200/25 bg-emerald-100/5 px-2.5 py-1.5'>In-browser chat</span>
         </div>
-        <div className='mt-5'>
-          <ActionLink href='https://github.com/jaredturck/TitusAI' className='border-cyan bg-cyan/80 text-canvas hover:bg-cyan/60'>GitHub</ActionLink>
+        <div className='mt-4 flex flex-wrap gap-3'>
+          <ActionLink href='https://jaredturck.github.io/TitusAI/' className='border-emerald-200 bg-emerald-200 text-[#10271c] hover:bg-emerald-100'>Visit site</ActionLink>
+          <ActionLink href='https://github.com/jaredturck/TitusAI' className='border-emerald-100/25 bg-emerald-100/5 text-emerald-50 hover:bg-emerald-100/12'>GitHub</ActionLink>
         </div>
-        <div className='mt-5 flex flex-wrap gap-2 text-xs text-white/75'>
-          <span className='rounded-full border border-cyan/20 px-2.5 py-1.5'>Decoder-only</span>
-          <span className='rounded-full border border-cyan/20 px-2.5 py-1.5'>Causal mask</span>
-          <span className='rounded-full border border-cyan/20 px-2.5 py-1.5'>Adaptive softmax</span>
-          <span className='rounded-full border border-cyan/20 px-2.5 py-1.5'>Single GPU training</span>
-        </div>
-      </div>
-
-      <div className={`absolute top-1/10 right-1/12 z-10 max-xl:right-1/24 flex h-3/4 w-1/3 max-w-sm flex-col overflow-hidden rounded-2xl border border-cyan/30 bg-surface shadow-2xl translate-z-20 transition-all delay-150 duration-700 max-md:inset-x-3.5 max-md:top-22 max-md:h-9/20 max-md:w-auto ${active ? 'translate-y-0 rotate-y-0 opacity-100' : 'translate-y-8 -rotate-y-3 opacity-0'}`}>
-        <div className='flex items-center justify-between px-4 pt-3 pb-2 text-xs text-white/75'>
-          <span>11:52</span>
-          <img className='size-4' src={camera_dot} alt='' />
-          <div className='flex items-center gap-2'>
-            <img className='size-3.5' src={signal_icon} alt='' />
-            <img className='size-3.5' src={wifi_icon} alt='' />
-            <img className='size-3.5' src={battery_icon} alt='' />
-          </div>
-        </div>
-        <div className='flex items-center justify-between gap-2 border-y border-cyan/10 bg-surface/60 px-4 py-3'>
-          <div className='flex items-center gap-2'>
-            <img className='size-5 rounded-sm object-contain' src={titus_logo} alt='' />
-            <b className='text-xs'>Titus AI</b>
-          </div>
-          <div className='flex items-center gap-2'>
-            <button className='rounded-full border border-white/12 bg-white/3 px-2 py-1 text-xs text-white' type='button'>Load model</button>
-            <button className='rounded-full border border-white/12 bg-white/3 px-2 py-1 text-xs text-white' type='button'>x</button>
-          </div>
-        </div>
-        <div className='flex min-h-0 flex-1 flex-col gap-2.5 overflow-hidden p-3 text-xs leading-snug max-md:p-2'>
-          <div className='max-w-5/6 shrink-0 rounded-xl border border-white/9 bg-white/5 px-3 py-2.5 max-sm:px-2 max-sm:py-1.5 text-white'>How can I assist you today?</div>
-          <div className='max-w-5/6 shrink-0 self-end rounded-xl bg-cyan/60 px-3 py-2.5 max-sm:px-2 max-sm:py-1.5 text-canvas'>How are you today?</div>
-          <div className='max-w-5/6 shrink-0 rounded-xl border border-white/9 bg-white/5 px-3 py-2.5 max-sm:px-2 max-sm:py-1.5 text-white'>Doing great - want to test the model with a prompt?</div>
-          <div className='max-w-5/6 shrink-0 self-end rounded-xl bg-cyan/60 px-3 py-2.5 max-sm:px-2 max-sm:py-1.5 text-canvas'>Give me a one-liner about what you do.</div>
-          <div className='max-w-5/6 shrink-0 rounded-xl border border-white/9 bg-white/5 px-3 py-2.5 max-sm:px-2 max-sm:py-1.5 text-white'>I generate text by predicting the next token, one step at a time.</div>
-          <div className='max-w-5/6 shrink-0 animate-pulse rounded-xl border border-white/9 bg-white/5 px-3 py-2.5 max-sm:px-2 max-sm:py-1.5 text-white/60 motion-reduce:animate-none'>Thinking...</div>
-        </div>
-        <div className='flex items-center gap-2 border-t border-cyan/10 p-3 max-sm:hidden'>
-          <label className='flex min-w-0 items-center gap-1 rounded-xl border border-white/10 bg-surface px-2 py-2 text-xs text-white/90'>
-            <input type='checkbox' /> Think
-          </label>
-          <input className='min-w-0 flex-1 rounded-xl border border-white/10 bg-surface px-2 py-2 text-xs text-white/90' type='text' placeholder='Type a message...' />
-          <button className='rounded-xl border border-white/10 bg-surface px-2 py-2 text-xs text-white/90' type='button'>Send</button>
-        </div>
-        <div className='flex items-center justify-around border-t border-cyan/10 px-10 py-2'>
-          <img className='size-4 opacity-70' src={back_icon} alt='' />
-          <img className='size-4 opacity-70' src={home_icon} alt='' />
-          <img className='size-4 opacity-70' src={recent_icon} alt='' />
-        </div>
-      </div>
+      </section>
     </div>
   )
 }

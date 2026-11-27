@@ -55,15 +55,6 @@ export function ScreenshotButton(props: { image: string; number: number; active:
   )
 }
 
-export function Statistic(props: { label: string; value: string }) {
-  return (
-    <article className='rounded-xl border border-cyan/20 bg-surface/70 p-3 max-md:p-2'>
-      <span className='block text-xs font-extrabold tracking-wider text-white/60'>{props.label}</span>
-      <b className='mt-1 block text-base max-md:text-sm'>{props.value}</b>
-    </article>
-  )
-}
-
 export function NeuralLayer(props: { label: string; children: ReactNode }) {
   return (
     <div className='relative z-10 grid justify-items-center gap-3'>
